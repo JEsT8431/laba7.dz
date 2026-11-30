@@ -16,7 +16,8 @@
    * **Иначе** (если введена другая буква): ничего не делать (программа просто завершится).
 5. **Конец.**
 ### Блок - схема
-<img width="701" height="921" alt="Untitled Diagram (1)" src="https://github.com/user-attachments/assets/1daff7c3-aec4-4e35-9246-e8b2d48214b6" />
+
+<img width="801" height="951" alt="7laba" src="https://github.com/user-attachments/assets/ada15d54-abca-4da9-8f02-b5c6568325bb" />
 
 ## 2. Реализация программы
 
